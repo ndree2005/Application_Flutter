@@ -100,7 +100,7 @@ class HelpSection extends StatelessWidget {
 
         // App Version
         Container(
-          padding: EdgeInsets.all(4.w),
+          padding: EdgeInsets.all(2.w),
           decoration: BoxDecoration(
             color: theme.colorScheme.surface,
             borderRadius: BorderRadius.circular(8),

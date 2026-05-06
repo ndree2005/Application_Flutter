@@ -39,7 +39,7 @@ class CampusSelectorWidget extends StatelessWidget {
         child: DropdownButton<String>(
           value: selectedCampus,
           hint: Padding(
-            padding: EdgeInsets.symmetric(horizontal: 4.w),
+            padding: EdgeInsets.symmetric(horizontal: 2.w),
             child: Row(
               children: [
                 CustomIconWidget(
@@ -59,7 +59,7 @@ class CampusSelectorWidget extends StatelessWidget {
           ),
           isExpanded: true,
           icon: Padding(
-            padding: EdgeInsets.only(right: 4.w),
+            padding: EdgeInsets.only(right: 4.w, left: 4.w),
             child: CustomIconWidget(
               iconName: 'arrow_drop_down',
               color: theme.colorScheme.onSurfaceVariant,

@@ -208,7 +208,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           ),
                           SizedBox(height: 1.h),
                           Text(
-                            'Welcome back! Please login to continue',
+                            'Welcome back! Please login to continue123',
                             style: theme.textTheme.bodyMedium?.copyWith(
                               color: theme.colorScheme.onSurfaceVariant,
                             ),

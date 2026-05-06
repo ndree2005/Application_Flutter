@@ -53,7 +53,7 @@ class QuickActionsWidget extends StatelessWidget {
     final theme = Theme.of(context);
 
     return Container(
-      margin: EdgeInsets.symmetric(horizontal: 4.w, vertical: 1.h),
+      margin: EdgeInsets.symmetric(horizontal: 2.w, vertical: 1.h),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -73,7 +73,7 @@ class QuickActionsWidget extends StatelessWidget {
             gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
               crossAxisCount: 2,
               crossAxisSpacing: 3.w,
-              mainAxisSpacing: 1.5.h,
+              mainAxisSpacing: 1.3.h,
               childAspectRatio: 1.5,
             ),
             itemCount: _quickActions.length,
@@ -98,7 +98,7 @@ class QuickActionsWidget extends StatelessWidget {
         onTap: () => _handleActionTap(context, action),
         borderRadius: BorderRadius.circular(12),
         child: Container(
-          padding: EdgeInsets.all(3.w),
+          padding: EdgeInsets.all(2.w),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisAlignment: MainAxisAlignment.center,
